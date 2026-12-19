@@ -78,7 +78,7 @@ jobs:
       - name: Demo
         run: python utils/ui_preview.py --export site/demo --back ../
 
-      - uses: actions/upload-pages-artifact@v5.0.0
+      - uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: site
 
